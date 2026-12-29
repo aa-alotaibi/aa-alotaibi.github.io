@@ -385,3 +385,11 @@ footer a:hover{color:#fff}
 .hero .btn.primary:hover,.p-hero .btn.primary:hover,.contact .btn.primary:hover{background:#E8F0EE;border-color:#E8F0EE;color:#0A2423}
 .topnav a.active{background:#fff;color:#0A2423}
 .contact .btn{gap:9px}
+
+/* wider content on large screens */
+@media (min-width:1500px){:root{--content:1240px}.hero .wrap{grid-template-columns:minmax(0,1fr) 340px}.portrait{max-width:340px}}
+@media (min-width:1800px){:root{--content:1320px}}
+
+/* header and sidebar: one solid colour, so they read as one frame */
+.topbar{background:#0A2423;backdrop-filter:none;border-bottom:1px solid rgba(255,255,255,.08)}
+.sidebar{background:#0A2423;border-right:1px solid rgba(255,255,255,.08)}
