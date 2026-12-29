@@ -3,62 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>From Downtime to Decisions | Abdulmajeed A. Alotaibi</title>
-<meta name="description" content="Industrial engineering case study: a heavy clay brick line after Lean Six Sigma. Analysis of real plant data, a validated Simio simulation model, What-If reliability scenarios and a staged improvement plan.">
+<title>Abdulmajeed A. Alotaibi | Industrial Engineering Portfolio</title>
+<meta name="description" content="Portfolio of Abdulmajeed A. Alotaibi, a senior Industrial Engineering student who uses data and industrial engineering methods to find where time and money are lost and support better decisions.">
 <meta name="author" content="Abdulmajeed A. Alotaibi">
-<link rel="canonical" href="https://aa-alotaibi.github.io/projects/heavy-clay/">
-<meta property="og:type" content="article">
+<link rel="canonical" href="https://aa-alotaibi.github.io/">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="Abdulmajeed A. Alotaibi | Industrial Engineering Portfolio">
-<meta property="og:title" content="From Downtime to Decisions | Abdulmajeed A. Alotaibi">
-<meta property="og:description" content="A heavy clay brick line after Lean Six Sigma, and the question of what to fix next. Real plant data, a validated Simio model and seven What-If scenarios.">
-<meta property="og:url" content="https://aa-alotaibi.github.io/projects/heavy-clay/">
-<meta property="og:image" content="https://aa-alotaibi.github.io/projects/heavy-clay/img/og-image.jpg?v=2">
+<meta property="og:title" content="Abdulmajeed A. Alotaibi | Industrial Engineering Portfolio">
+<meta property="og:description" content="Where engineering meets business. Industrial engineering projects built on real data, statistics and simulation.">
+<meta property="og:url" content="https://aa-alotaibi.github.io/">
+<meta property="og:image" content="https://aa-alotaibi.github.io/assets/img/og-portfolio.jpg">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="3D Simio model of a heavy clay brick production line">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Abdulmajeed A. Alotaibi, Industrial Engineering Portfolio">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0F766E">
-<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/style.css?v=20261229-3">
+<link rel="stylesheet" href="style.css?v=20261229-4">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 
 <aside class="sidebar" id="sidebar" aria-label="Sidebar">
   <button class="sb-close" type="button" data-close-drawer aria-label="Close menu">Close ✕</button>
-  <a class="sb-id" href="../../index.html" aria-label="Abdulmajeed A. Alotaibi, Industrial Engineering Portfolio: home">
+  <a class="sb-id" href="#top" aria-label="Abdulmajeed A. Alotaibi, Industrial Engineering Portfolio: back to top">
     <span class="sb-mono" aria-hidden="true">AA</span>
     <span class="sb-t"><b>Industrial Engineering</b>Portfolio</span>
   </a>
-  <ul class="sb-nav">
-    <li><a href="../../index.html#work"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All Work</a></li>
-  </ul>
-  <div class="sb-label">This project</div>
+  <div class="sb-label">On this page</div>
   <ul class="sb-nav" data-spy>
-    <li><a href="#story"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3V5Z"/><path d="M21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7V5Z"/></svg>Project Story</a></li>
-    <li><a href="#dashboard"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg>Dashboard</a></li>
-    <li><a href="#simulation"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5 3.5-5 3.5v-7Z"/></svg>Simulation Video</a></li>
-    <li><a href="#scenarios"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>What-If Scenarios</a></li>
-    <li><a href="#report"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>Report</a></li>
+    <li><a href="#work"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Work</a></li>
+    <li><a href="#skills"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg>Skills</a></li>
+    <li><a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>About</a></li>
+    <li><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Contact</a></li>
   </ul>
-  <div class="sb-foot">Solo project · Manufacturing · 2026</div>
+  <div class="sb-label">Profile</div>
+  <ul class="sb-nav">
+    <li><a href="https://www.linkedin.com/in/majalotaibi/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
+  </ul>
+  <div class="sb-foot">Senior Industrial Engineering student</div>
 </aside>
 <div class="scrim" data-close-drawer></div>
 
 <div class="main">
   <header class="topbar">
     <div class="in">
-      <a class="wordmark" href="../../index.html">Abdulmajeed A. Alotaibi</a>
+      <a class="wordmark" href="#top">Abdulmajeed A. Alotaibi</a>
       <nav aria-label="Main">
-        <ul class="topnav">
-          <li><a class="active" href="../../index.html#work" aria-current="true">Work</a></li>
-          <li><a href="../../index.html#about">About</a></li>
-          <li><a href="../../index.html#contact">Contact</a></li>
+        <ul class="topnav" data-spy>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
       <button class="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
@@ -66,234 +66,126 @@
   </header>
 
   <main id="main">
-    <header class="p-hero">
+    <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
-        <div class="tags">Solo project · Manufacturing · 2026</div>
-        <h1>From Downtime to Decisions</h1>
-        <p class="lead">A heavy clay brick line after Lean Six Sigma, and the question of what to fix next.</p>
-        <dl class="p-meta">
-          <div><dt>Role</dt><dd>Independent Project</dd></div>
-          <div><dt>Tools</dt><dd>Power BI · Power Query · Simio · Statistical Analysis</dd></div>
-          <div><dt>Data</dt><dd>Real-world manufacturing dataset</dd></div>
-        </dl>
-        <div class="btns">
-          <a class="btn primary" href="#simulation">▶ Watch the simulation</a>
-          <a class="btn" href="#dashboard">Explore the dashboard</a>
-          <a class="btn" href="#report">Read the report</a>
+        <div>
+          <p class="eyebrow">Senior Industrial Engineering Student</p>
+          <h1 id="hero-title">Where engineering meets <span class="hl">business.</span></h1>
+          <p class="lead">I use data and industrial engineering methods to find where time and money are lost, test which improvements are worth making, and support decisions that make sense for the business.</p>
+          <div class="btns">
+            <a class="btn primary" href="#work">View Work</a>
+            <a class="btn" href="#contact">Contact</a>
+          </div>
+          <p class="extra"><a href="https://www.linkedin.com/in/majalotaibi/" target="_blank" rel="noopener">LinkedIn ↗</a></p>
         </div>
-        <figure class="p-cover">
-          <img src="img/simio-facility.jpg" alt="3D view of the Simio model of the brick production line, from silo to packaging" width="1600" height="900" fetchpriority="high">
-          <figcaption>Simio model of the production line, built from the plant's failure and repair records.</figcaption>
+        <figure class="portrait">
+          <img src="assets/img/profile.jpg" alt="Portrait of Abdulmajeed A. Alotaibi" width="320" height="400" fetchpriority="high">
         </figure>
       </div>
-    </header>
+    </section>
 
-    <section id="highlights" aria-labelledby="hl-title" style="padding-top:8px">
+    <section id="work" aria-labelledby="work-title">
       <div class="wrap">
-        <div class="sec-head"><h2 id="hl-title">Project Highlights</h2></div>
-        <div class="hl">
-          <div class="card real">
-            <h3>Real Plant Data</h3>
-            <ul>
-              <li><b>+5.2 pp</b><span>OEE improvement</span></li>
-              <li><b>−24.7%</b><span>Failure-related downtime</span></li>
-              <li><b>−24.6%</b><span>Daily failure frequency</span></li>
+        <div class="sec-head"><h2 id="work-title">Selected Work</h2></div>
+        <a class="card work-card" href="heavy-clay.html">
+          <div class="shot"><img src="projects/heavy-clay/img/simio-facility-card.jpg" alt="3D Simio model of the heavy clay brick production line" width="960" height="540" loading="lazy"></div>
+          <div class="body">
+            <div class="tags">Solo project · Manufacturing · 2026</div>
+            <h3>From Downtime to Decisions</h3>
+            <p>A brick production line after Lean Six Sigma: equipment failures fell by about a quarter, yet total unplanned downtime improved only slightly. I analyzed where production time was being lost and used simulation to evaluate which stations should be improved first.</p>
+            <ul class="stats" aria-label="Key results">
+              <li><b>+5.2 pp</b><span>OEE</span></li>
+              <li><b>−24.7%</b><span>Breakdown downtime</span></li>
+              <li><b>7</b><span>What-if scenarios</span></li>
             </ul>
-            <p class="fine">After-LSS vs Before-LSS, from my analysis of a public plant dataset. These changes came from the plant's Lean Six Sigma program; I analyzed them, I did not implement them.</p>
+            <div class="chips" aria-label="Tools and methods"><span class="chip">Power BI</span><span class="chip">Statistics</span><span class="chip">Reliability</span><span class="chip">Simio</span></div>
+            <span class="more">Read the case study →</span>
           </div>
-          <div class="card sim">
-            <h3>Simulation Study</h3>
-            <ul>
-              <li><b>3</b><span>Critical stations</span></li>
-              <li><b>7</b><span>What-If scenarios</span></li>
-              <li><b>100</b><span>Replications per scenario</span></li>
-              <li><b>900</b><span>Total replications in the final comparison, including both baseline models</span></li>
-            </ul>
-            <p class="fine">Hypothetical scenarios tested in the simulation model, not measured plant outcomes.</p>
-          </div>
-        </div>
+        </a>
       </div>
     </section>
 
-    <section id="story" aria-labelledby="story-title">
+    <section id="approach" class="band" aria-labelledby="approach-title">
       <div class="wrap">
-        <div class="sec-head"><h2 id="story-title">Project Story</h2><p>Select a step to jump to it.</p></div>
-        <nav class="path" aria-label="Project steps">
-          <a class="stop" href="#background"><i></i><b>Data</b><span>Plant records</span></a>
-          <a class="stop" href="#analysis"><i></i><b>Statistics</b><span>Real or noise?</span></a>
-          <a class="stop" href="#analysis"><i></i><b>Reliability</b><span>Pick the machines</span></a>
-          <a class="stop sim" href="#simulation"><i></i><b>Simulation</b><span>Build the line</span></a>
-          <a class="stop sim" href="#validation"><i></i><b>Validation</b><span>Match the plant</span></a>
-          <a class="stop sim" href="#scenarios"><i></i><b>What-If</b><span>Test the fixes</span></a>
-          <a class="stop dec" href="#plan"><i></i><b>Actions</b><span>Staged plan</span></a>
-        </nav>
-        <div class="key"><span>Real plant data</span><span class="s">Simulation</span><span class="d">Decision</span></div>
-
-        <div class="two" id="background" style="margin-top:48px">
-          <div class="prose">
-            <h3>Why this line</h3>
-            <p>The data came from a real heavy clay plant, recorded by its own MES. It covered the same line before and after a Lean Six Sigma program, which made it possible to ask a question plants often answer by feel: did the improvement work, and what should come next?</p>
-            <h3>The first surprise</h3>
-            <p>The headline numbers looked good: OEE was up, and breakdowns had dropped by about a quarter. But when I added up every unplanned stop, the line was losing almost as much time as before. The losses had moved, not disappeared. That changed the question from "did it improve?" to "where did the time go?"</p>
+        <div class="sec-head"><h2 id="approach-title">How I work</h2></div>
+        <div class="approach">
+          <div class="card">
+            <svg class="ap-ico" viewBox="0 0 24 24" aria-hidden="true" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
+            <div class="n">01</div><h3>Understand the problem</h3>
+            <p>Define the problem, understand the process, and identify what needs to improve.</p>
           </div>
-          <aside class="card aside" aria-label="At a glance">
-            <h3>At a glance</h3>
-            <ul>
-              <li>Public dataset from a real heavy clay plant (Zenodo record 17855209, Evocon MES)</li>
-              <li>Two periods: before and after Lean Six Sigma</li>
-              <li>Tools: Power BI, Power Query, statistical tests, Simio</li>
-              <li>Output: dashboard, validated simulation model, 10-page report</li>
-            </ul>
-          </aside>
-        </div>
-
-        <div class="two" id="analysis" style="margin-top:40px">
-          <div class="prose">
-            <h3>How I analyzed the plant data</h3>
-            <p>I loaded the plant's shift and stop records into Power BI and prepared them in Power Query: correct data types, a Period field to split the two periods, and separate fact and date tables so both periods sat on the same basis. The dashboard then compares OEE, downtime and reliability indicators across the two periods.</p>
-            <p>I tested every important change before calling it real: a Welch t-test for OEE, a Mann–Whitney test for daily failures, and I-MR control charts for stability. The same records pointed to three critical stations, each for a different reason.</p>
+          <div class="card">
+            <svg class="ap-ico" viewBox="0 0 24 24" aria-hidden="true" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20v-4M9 20v-7M14 20v-5M19 20V9"/><path d="m4 11 5-4 5 3 6-6"/><path d="M16 4h4v4"/></svg>
+            <div class="n">02</div><h3>Analyze the evidence</h3>
+            <p>Use data and engineering methods to identify patterns, root causes, and improvement opportunities.</p>
           </div>
-          <aside class="card aside" aria-label="What the plant data said">
-            <h3>What the plant data said</h3>
-            <ul>
-              <li>OEE rose 5.2 points (p = 0.039)</li>
-              <li>Breakdowns fell about a quarter, but total unplanned stops fell only 3.9%</li>
-              <li>Dryer: fails most often</li>
-              <li>Hacking Station: longest repairs</li>
-              <li>Extruder Press: failures rose after LSS</li>
-            </ul>
-          </aside>
-        </div>
-
-        <div id="contribution" style="margin-top:48px">
-          <div class="card" style="padding:24px 26px">
-            <h3 style="font-size:20px;margin-bottom:6px">My contribution</h3>
-            <p class="muted" style="font-size:15.5px;margin-bottom:16px">Solo project, based on a public dataset. My role covered:</p>
-            <ul class="contrib">
-              <li>Analyzing production and downtime records</li>
-              <li>Interpreting manufacturing performance indicators</li>
-              <li>Identifying critical equipment</li>
-              <li>Developing the Simio simulation model</li>
-              <li>Comparing simulation results against real plant data</li>
-              <li>Evaluating reliability improvement scenarios</li>
-              <li>Developing a staged engineering recommendation</li>
-            </ul>
+          <div class="card">
+            <svg class="ap-ico" viewBox="0 0 24 24" aria-hidden="true" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 4h6v2H9z"/><path d="m9 13 2 2 4-4"/></svg>
+            <div class="n">03</div><h3>Evaluate solutions</h3>
+            <p>Compare alternatives, test assumptions, and recommend practical improvements based on evidence.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="dashboard" aria-labelledby="dash-title">
+    <section id="skills" aria-labelledby="skills-title">
       <div class="wrap">
-        <div class="sec-head">
-          <h2 id="dash-title">Explore the dashboard</h2>
-          <p>Seven pages exported from the Power BI dashboard, from the plant's own data to the simulation and the plan. Select a page to view it full screen and zoom in.</p>
+        <div class="sec-head"><h2 id="skills-title">Technical Skills</h2></div>
+        <div class="skills">
+          <div class="card skill-card">
+            <div class="skill-head"><span class="skill-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V11M10 20V5M16 20v-6M21 20H3"/></svg></span><h3>Data Analytics</h3></div>
+            <ul class="skill-tags"><li>Power BI</li><li>Power Query</li><li>Microsoft Excel</li></ul>
+          </div>
+          <div class="card skill-card">
+            <div class="skill-head"><span class="skill-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19h18"/><path d="M4 18c3 0 4-12 8-12s5 12 8 12"/></svg></span><h3>Statistical Analysis</h3></div>
+            <ul class="skill-tags"><li>Statistical Process Control (SPC)</li><li>Design of Experiments (DOE)</li><li>Hypothesis Testing</li></ul>
+          </div>
+          <div class="card skill-card">
+            <div class="skill-head"><span class="skill-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg></span><h3>Simulation</h3></div>
+            <ul class="skill-tags"><li>Simio</li><li>Model Validation</li><li>What-If Analysis</li></ul>
+          </div>
+          <div class="card skill-card">
+            <div class="skill-head"><span class="skill-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><h3>Process Improvement</h3></div>
+            <ul class="skill-tags"><li>Lean Six Sigma</li><li>OEE Analysis</li><li>Reliability Analysis</li></ul>
+          </div>
         </div>
-        <div class="gallery" id="gallery">
-          <button class="g-item" type="button" data-full="img/dashboard-01.jpg"><img src="img/dashboard-01-thumb.jpg" alt="Dashboard page 01: OEE before and after Lean Six Sigma" width="1200" height="675" loading="lazy"><span class="cap"><b>01 — Did the line perform better after Lean Six Sigma?</b><span><i class="dot"></i>Real plant data</span></span></button>
-          <button class="g-item" type="button" data-full="img/dashboard-02.jpg"><img src="img/dashboard-02-thumb.jpg" alt="Dashboard page 02: unplanned stops by type, reason and day" width="1200" height="675" loading="lazy"><span class="cap"><b>02 — Where is production time being lost?</b><span><i class="dot"></i>Real plant data</span></span></button>
-          <button class="g-item" type="button" data-full="img/dashboard-03.jpg"><img src="img/dashboard-03-thumb.jpg" alt="Dashboard page 03: repair times and station reliability" width="1200" height="675" loading="lazy"><span class="cap"><b>03 — Which machines matter most?</b><span><i class="dot"></i>Real plant data</span></span></button>
-          <button class="g-item" type="button" data-full="img/dashboard-04.jpg"><img src="img/dashboard-04-thumb.jpg" alt="Dashboard page 04: simulated versus real plant values" width="1200" height="675" loading="lazy"><span class="cap"><b>04 — Can we trust the simulation model?</b><span><i class="dot mix"></i>Real vs simulation</span></span></button>
-          <button class="g-item" type="button" data-full="img/dashboard-05.jpg"><img src="img/dashboard-05-thumb.jpg" alt="Dashboard page 05: simulated reliability before and after Lean Six Sigma and with improvements" width="1200" height="675" loading="lazy"><span class="cap"><b>05 — How much did reliability improve, and what more is possible?</b><span><i class="dot sim"></i>Simulation</span></span></button>
-          <button class="g-item" type="button" data-full="img/dashboard-06.jpg"><img src="img/dashboard-06-thumb.jpg" alt="Dashboard page 06: failure-related downtime by What-If scenario" width="1200" height="675" loading="lazy"><span class="cap"><b>06 — Which station should be improved first?</b><span><i class="dot sim"></i>Hypothetical simulation scenarios</span></span></button>
-          <button class="g-item" type="button" data-full="img/dashboard-07.jpg"><img src="img/dashboard-07-thumb.jpg" alt="Dashboard page 07: findings and staged recommendation" width="1200" height="675" loading="lazy"><span class="cap"><b>07 — What should the plant do next?</b><span><i class="dot mix"></i>Real data and simulation</span></span></button>
-        </div>
-        <p class="note">All seven pages are also available as one file: <a href="files/From-Downtime-to-Decisions-Dashboard.pdf" target="_blank" rel="noopener">dashboard PDF</a>.</p>
       </div>
     </section>
 
-    <section id="simulation" aria-labelledby="sim-title">
+    <section id="certifications" aria-labelledby="cert-title" style="padding-top:8px">
       <div class="wrap">
-        <div class="sec-head">
-          <h2 id="sim-title">Watch the simulation</h2>
-          <p>A short walkthrough of the Simio model, showing the production line from silo to packaging using failure and repair parameters based on actual plant records.</p>
-        </div>
-        <div class="video">
-          <video controls preload="metadata" playsinline poster="img/video-poster.jpg" aria-label="Simio simulation walkthrough of the brick production line">
-            <source src="media/simulation.mp4" type="video/mp4">
-            Your browser does not support embedded video. <a href="media/simulation.mp4">Download the simulation video (MP4)</a>.
-          </video>
-        </div>
-        <div class="two" style="margin-top:32px">
-          <div class="prose">
-            <h3>Building the model</h3>
-            <p>I rebuilt the line in Simio: nine machines in series from silo to packaging, about 6,000 bricks per hour, with failure and repair times taken from the plant's records.</p>
+        <div class="sec-head"><h2 id="cert-title">Certifications</h2></div>
+        <div class="card cert">
+          <div>
+            <h3>Certified Associate in Project Management (CAPM)®</h3>
+            <p>Project Management Institute (PMI) · Issued January 2026 · Valid until January 2029</p>
           </div>
-          <div class="prose" id="validation">
-            <h3>Checking it against the plant</h3>
-            <p>Before testing anything, I ran the Before-LSS and After-LSS models 30 times each and compared them with the plant. Every value landed within ±10%, so both models were frozen and used as they were.</p>
-          </div>
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span class="badge">Active</span><a class="btn" href="https://www.credly.com/badges/5bf28bb3-e486-4cc4-a608-c26bf2be8783" target="_blank" rel="noopener" style="padding:8px 14px;font-size:14px">View credential ↗<span class="sr-only"> (CAPM on Credly, opens in a new tab)</span></a></div>
         </div>
       </div>
     </section>
 
-    <section id="scenarios" aria-labelledby="sc-title">
+    <section id="about" class="band" aria-labelledby="about-title">
+      <div class="wrap about">
+        <h2 id="about-title">About</h2>
+        <div class="txt">
+          <p>I'm a senior Industrial Engineering student at King Abdulaziz University. My studies gave me a base in statistics, operations research, quality, and simulation, and I keep building on it through hands-on projects and professional certifications.</p>
+          <p>What I enjoy most is the part before the answer: understanding how a system really works, questioning the first explanation, and checking it against the data. In my brick line project, the obvious story was that fewer breakdowns meant less lost time. The data showed that the losses had moved, not disappeared. That kind of problem is what keeps me interested.</p>
+          <p>I'm especially interested in where engineering meets business: how operational decisions show up in cost, capacity, and financial results. That is the direction I'm working toward.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
       <div class="wrap">
-        <div class="sec-head">
-          <h2 id="sc-title">What-If scenarios</h2>
-          <p>Each scenario gave one, two or all three critical stations the same change: MTBF increased by 10% and MTTR reduced by 10%. Seven scenarios, 100 replications each.</p>
-        </div>
-        <p class="tcap" id="sc-cap">Simulation averages: failure-related downtime in min/day, 100 replications per scenario.</p>
-        <div class="table-wrap">
-          <table aria-describedby="sc-cap">
-            <thead><tr><th scope="col">Rank</th><th scope="col">Scenario</th><th scope="col" class="num">Average (min/day)</th><th scope="col" class="num">vs baseline</th></tr></thead>
-            <tbody>
-              <tr class="base"><td>—</td><td>After-LSS baseline (no change)</td><td class="num">39.01</td><td class="num">—</td></tr>
-              <tr class="best"><td>1</td><td>Combined improvement (all three stations)</td><td class="num">37.19</td><td class="num">−1.82</td></tr>
-              <tr><td>2</td><td>Extruder Press + Hacking Station</td><td class="num">37.71</td><td class="num">−1.30</td></tr>
-              <tr><td>3</td><td>Hacking Station only</td><td class="num">37.84</td><td class="num">−1.17</td></tr>
-              <tr><td>4</td><td>Extruder Press only</td><td class="num">38.15</td><td class="num">−0.86</td></tr>
-              <tr><td>5</td><td>Dryer + Extruder Press</td><td class="num">38.74</td><td class="num">−0.27</td></tr>
-              <tr><td>6</td><td>Dryer + Hacking Station</td><td class="num">38.99</td><td class="num">−0.02</td></tr>
-              <tr><td>7</td><td>Dryer only</td><td class="num">39.67</td><td class="num">+0.66</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="note">These are simulation averages, not measured plant results. The Combined scenario gave the lowest average failure-related downtime. The gap between the best and worst scenarios (2.48 min/day) is smaller than the run-to-run variation (95% confidence half-widths of about 6.4 to 7.4 min/day), so the ranking is not proof that one scenario is statistically better than another. It is an order of action, not a promised saving.</p>
-
-        <div id="plan" style="margin-top:36px">
-          <h3 style="font-size:20px">Where to start</h3>
-          <p class="muted" style="margin-top:8px;max-width:72ch">Combined gave the lowest average, but it means changing three stations at once. Hacking Station alone came closest of any single station, so it is the recommended starting point for a practical pilot.</p>
-          <div class="phases">
-            <div class="card"><div class="lab">PHASE 1 · START HERE</div><h3>Hacking Station</h3><p>Shorten the long repairs: spare parts ready and clear escalation. Best single-station result in the simulation (37.84 min/day).</p></div>
-            <div class="card"><div class="lab">PHASE 2</div><h3>Extruder Press</h3><p>Fewer failures: preventive maintenance and root-cause work on repeat stops. Together with Hacking, the strongest pair (37.71 min/day).</p></div>
-            <div class="card"><div class="lab">PHASE 3 · IF JUSTIFIED</div><h3>Dryer</h3><p>Condition monitoring and inspections, once its benefit can be weighed against its cost.</p></div>
+        <div class="card">
+          <div>
+            <h2 id="contact-title">Let's connect.</h2>
+            <p>I'm looking for internship opportunities and always happy to connect with professionals across industries. If you're working on a problem where data or industrial engineering methods could help, I'd be glad to hear from you.</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="limits" aria-labelledby="limits-title" style="padding-top:8px">
-      <div class="wrap">
-        <div class="sec-head"><h2 id="limits-title">Decisions along the way</h2></div>
-        <div class="judg">
-          <div class="card"><h3>Keep real and simulated apart</h3><p>Every chart and sentence says which one it comes from, because mixing them is the easiest way to overstate a result.</p></div>
-          <div class="card"><h3>Validate before testing</h3><p>I compared the model with the plant first, then froze it, so the What-If results could not be tuned to look better.</p></div>
-          <div class="card"><h3>Rank, don't promise</h3><p>The gaps between scenarios were smaller than the model's own variation, so I present them as an order of action, not as guaranteed savings.</p></div>
-        </div>
-        <div class="two" style="margin-top:40px">
-          <div class="prose">
-            <h3>What the model can't do</h3>
-            <p>The simulation only covers breakdowns. It doesn't see speed losses, quality, or the handling and rack stops that grew after LSS. Failure times use real averages, but their shape was assumed. And without cost data, it can say where to start, not whether it pays.</p>
-          </div>
-          <div class="prose">
-            <h3>If I did it again</h3>
-            <p>I would ask for cost data at the start, so the recommendation could end in a number, not a rule. I would also collect more repair records to fit the failure distributions properly, and look at the non-breakdown stops earlier, since that is where most of the lost time now sits.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="report" aria-labelledby="report-title">
-      <div class="wrap report">
-        <div class="doc"><img src="img/report-cover.jpg" alt="Cover of the report From Downtime to Decisions" width="910" height="1287" loading="lazy"></div>
-        <div>
-          <h2 id="report-title">Read the report</h2>
-          <p>The complete engineering case study covering the data analysis, simulation methodology, validation, What-If scenarios, limitations, and staged improvement plan.</p>
-          <p class="note" style="margin-top:8px">PDF · 10 pages · 1.1 MB</p>
-          <div class="btns" style="margin-top:20px">
-            <a class="btn primary" href="files/From-Downtime-to-Decisions-Report.pdf" target="_blank" rel="noopener">Open in browser</a>
-            <a class="btn" href="files/From-Downtime-to-Decisions-Report.pdf" download="From-Downtime-to-Decisions_Abdulmajeed-A-Alotaibi.pdf">Download PDF</a>
+          <div class="btns">
+            <a class="btn primary" href="mailto:mjealotaibi@gmail.com"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>mjealotaibi@gmail.com</a>
+            <a class="btn" href="https://www.linkedin.com/in/majalotaibi/" target="_blank" rel="noopener">LinkedIn ↗</a>
           </div>
         </div>
       </div>
@@ -303,23 +195,10 @@
   <footer>
     <div class="wrap">
       <span>© 2026 Abdulmajeed A. Alotaibi · Industrial Engineering Portfolio</span>
-      <span class="links"><a href="../../index.html#work">← All Work</a><a href="https://www.linkedin.com/in/majalotaibi/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:mjealotaibi@gmail.com">Email</a><a href="#top">Back to top ↑</a></span>
+      <span class="links"><a href="https://www.linkedin.com/in/majalotaibi/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:mjealotaibi@gmail.com">Email</a></span>
     </div>
   </footer>
 </div>
-
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
-  <div class="lb-top">
-    <span class="lb-title" id="lb-title"></span>
-    <button type="button" id="lb-close" aria-label="Close viewer">Close ✕</button>
-  </div>
-  <div class="lb-stage" id="lb-stage"><img id="lb-img" alt="" width="3200" height="1800"></div>
-  <div class="lb-bar">
-    <button type="button" id="lb-prev" aria-label="Previous page">← Previous</button>
-    <button type="button" id="lb-zoom" aria-pressed="false">Zoom in</button>
-    <button type="button" id="lb-next" aria-label="Next page">Next →</button>
-  </div>
-</div>
-<script src="../../assets/js/site.js?v=20261229-3" defer></script>
+<script src="assets/js/site.js?v=20261229-3" defer></script>
 </body>
 </html>
