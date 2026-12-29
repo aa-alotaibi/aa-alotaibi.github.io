@@ -393,3 +393,35 @@ footer a:hover{color:#fff}
 /* header and sidebar: one solid colour, so they read as one frame */
 .topbar{background:#0A2423;backdrop-filter:none;border-bottom:1px solid rgba(255,255,255,.08)}
 .sidebar{background:#0A2423;border-right:1px solid rgba(255,255,255,.08)}
+
+/* ---------- light / dark switch ---------- */
+.tb-actions{display:flex;align-items:center;gap:8px}
+.theme-btn{all:unset;box-sizing:border-box;cursor:pointer;width:38px;height:38px;border-radius:999px;display:grid;place-items:center;color:#fff;border:1px solid rgba(255,255,255,.28);transition:background var(--ease),border-color var(--ease)}
+.theme-btn:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.7)}
+.theme-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.theme-btn svg{width:18px;height:18px}
+.theme-btn .sun{display:none}
+[data-theme="dark"] .theme-btn .sun{display:block}
+[data-theme="dark"] .theme-btn .moon{display:none}
+
+/* ---------- dark mode ---------- */
+[data-theme="dark"]{color-scheme:dark;
+  --primary:#45B8A9;--primary-dark:#7FD9CC;--primary-soft:rgba(69,184,169,.15);
+  --bg:#0D1C1B;--card:#142725;--text:#E4ECEA;--text-2:#A3B8B4;--border:#25423E;
+  --real:#C98B64;--sim:#98AC88;--accent:#E3A47E;--accent-soft:rgba(227,164,126,.16)}
+[data-theme="dark"] section.band{background:#102220;border-color:#1E3A36}
+[data-theme="dark"] section.band .card{background:#162C2A}
+[data-theme="dark"] .btn{background:transparent;color:var(--text);border-color:#3A5A55}
+[data-theme="dark"] .btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+[data-theme="dark"] .btn.primary{background:#45B8A9;border-color:#45B8A9;color:#0A2423}
+[data-theme="dark"] .btn.primary:hover{background:#7FD9CC;border-color:#7FD9CC;color:#0A2423}
+[data-theme="dark"] .hero .btn.primary,[data-theme="dark"] .p-hero .btn.primary,[data-theme="dark"] .contact .btn.primary{background:#fff;border-color:#fff;color:#0A2423}
+[data-theme="dark"] .hero .btn.primary:hover,[data-theme="dark"] .p-hero .btn.primary:hover,[data-theme="dark"] .contact .btn.primary:hover{background:#E8F0EE;border-color:#E8F0EE}
+[data-theme="dark"] .hero .btn:not(.primary),[data-theme="dark"] .p-hero .btn:not(.primary),[data-theme="dark"] .contact .btn:not(.primary){border-color:rgba(255,255,255,.45);color:#fff}
+[data-theme="dark"] th{background:#1A322F}
+[data-theme="dark"] .g-item img{background:#0F201E}
+[data-theme="dark"] .report .doc{background:var(--card)}
+[data-theme="dark"] .portrait img{background:#1A2E2C}
+[data-theme="dark"] .work-card .body{background:var(--card)}
+[data-theme="dark"] tr.best td{color:var(--text)}
+[data-theme="dark"] ::selection{background:rgba(69,184,169,.35)}
