@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261229-7">
+<link rel="stylesheet" href="style.css?v=20261229-8">
 <script>/* apply the saved or system theme before the page paints */
 try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark')}}catch(e){}</script>
 </head>
@@ -49,6 +49,7 @@ try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia&&m
     <li><a href="#scenarios"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>What-If Scenarios</a></li>
     <li><a href="#report"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>Report</a></li>
   </ul>
+  <button class="theme-btn sb-theme" type="button" aria-pressed="false" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><span class="t-dark">Dark mode</span><span class="t-light">Light mode</span></button>
   <div class="sb-foot">Solo project · Manufacturing · 2026</div>
 </aside>
 <div class="scrim" data-close-drawer></div>
@@ -325,11 +326,11 @@ try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia&&m
 </div>
 <script src="assets/js/site.js?v=20261229-3" defer></script>
 <script>/* light / dark switch: remembers the choice on this device */
-(function(){var b=document.querySelector('.theme-btn'),r=document.documentElement;if(!b)return;
+(function(){var bs=document.querySelectorAll('.theme-btn'),r=document.documentElement;if(!bs.length)return;
 function apply(t){var d=t==='dark';if(d){r.setAttribute('data-theme','dark')}else{r.removeAttribute('data-theme')}
-b.setAttribute('aria-pressed',d?'true':'false');b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');b.title=d?'Light mode':'Dark mode'}
+for(var i=0;i<bs.length;i++){bs[i].setAttribute('aria-pressed',d?'true':'false');bs[i].setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode')}}
 apply(r.getAttribute('data-theme')==='dark'?'dark':'light');
-b.addEventListener('click',function(){var t=r.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('theme',t)}catch(e){}});})();
+for(var i=0;i<bs.length;i++){bs[i].addEventListener('click',function(){var t=r.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('theme',t)}catch(e){}})}})();
 </script>
 </body>
 </html>
