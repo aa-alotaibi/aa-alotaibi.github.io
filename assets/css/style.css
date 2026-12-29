@@ -297,3 +297,91 @@ tbody tr:last-child td{border-bottom:0}
 .p-meta dt{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--primary);margin-bottom:4px}
 .p-meta dd{margin:0;font-size:14.5px;line-height:1.45;color:var(--text)}
 @media (max-width:720px){.p-meta{grid-template-columns:minmax(0,1fr)}.p-meta div{border-left:0}.p-meta div+div{border-top:1px solid var(--border)}}
+
+/* ---------- visual rhythm (preview) ---------- */
+section.band{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+section.band .card{background:var(--bg)}
+section.band + section{padding-top:56px}
+.ap-ico{width:40px;height:40px;padding:9px;border-radius:10px;background:var(--primary-soft);margin-bottom:14px}
+.stats{list-style:none;margin:4px 0 6px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.stats li{padding:12px 10px 12px 0}
+.stats li+li{padding-left:14px;border-left:1px solid var(--border)}
+.stats b{display:block;font-size:22px;line-height:1.15;font-weight:600;color:var(--primary);font-variant-numeric:tabular-nums}
+.stats span{display:block;font-size:12.5px;color:var(--text-2);margin-top:2px}
+.contact{background:var(--primary)}
+.contact .card{background:transparent;border:0;padding-left:0;padding-right:0}
+.contact h2{color:#fff}
+.contact p{color:rgba(255,255,255,.86)}
+.contact .btn{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.contact .btn:hover{border-color:#fff;color:#fff;background:rgba(255,255,255,.08)}
+.contact .btn.primary{background:#fff;border-color:#fff;color:var(--primary)}
+.contact .btn.primary:hover{background:var(--primary-soft);border-color:var(--primary-soft);color:var(--primary-dark)}
+.contact :focus-visible{outline-color:#fff}
+
+/* ---------- option A: teal + copper (the brick colour from the project) ---------- */
+:root{--accent:#B45F34;--accent-soft:#F5E4D9}
+.eyebrow{color:var(--accent)}
+.hero h1 .hl{color:var(--accent)}
+.stats b{color:var(--accent)}
+.approach .n{color:var(--accent)}
+.work-card .tags{color:var(--accent);font-weight:500}
+.sec-head h2{position:relative;padding-bottom:12px}
+.sec-head h2::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:3px;border-radius:3px;background:var(--accent)}
+.about h2{position:relative;padding-bottom:12px;align-self:start}
+.about h2::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:3px;border-radius:3px;background:var(--accent)}
+.contact{background:radial-gradient(circle at 88% 10%,rgba(255,255,255,.10),transparent 40%),linear-gradient(135deg,#0F766E 0%,#0B4F4A 100%)}
+
+/* ---------- option B: dark hero ---------- */
+.hero{background:radial-gradient(circle at 82% 18%,rgba(45,212,191,.22),transparent 42%),radial-gradient(circle at 10% 100%,rgba(180,95,52,.20),transparent 40%),linear-gradient(135deg,#0A2423 0%,#0E3532 100%);padding:76px 0 70px;border-bottom:1px solid #0A2423}
+.hero h1{color:#fff}
+.hero .lead{color:rgba(255,255,255,.78)}
+.hero .eyebrow{color:#F2B48C}
+.hero h1 .hl{background:none;color:#F2B48C;padding:0}
+.hero .btn{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}
+.hero .btn:hover{border-color:#fff;color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.primary{background:#2DD4BF;border-color:#2DD4BF;color:#0A2423}
+.hero .btn.primary:hover{background:#5EEAD4;border-color:#5EEAD4;color:#0A2423}
+.hero .extra a{color:#5EEAD4}
+.hero .portrait img{border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hero :focus-visible{outline-color:#fff}
+.topbar{background:rgba(10,36,35,.96);border-bottom-color:#0A2423}
+.topbar .wordmark{color:#fff}
+.topnav a{color:rgba(255,255,255,.75)}
+.topnav a:hover{color:#fff}
+.topnav a.active{background:#2DD4BF;color:#0A2423}
+.menu-btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.contact{background:radial-gradient(circle at 88% 10%,rgba(45,212,191,.18),transparent 40%),linear-gradient(135deg,#0A2423 0%,#0E3532 100%)}
+.contact .btn.primary{background:#2DD4BF;border-color:#2DD4BF;color:#0A2423}
+
+.sidebar{background:#0A2423}
+.sidebar .sb-nav a.active,.sidebar .sb-nav a:hover{background:rgba(45,212,191,.14)}
+/* option B: project page hero */
+.p-hero{background:radial-gradient(circle at 85% 8%,rgba(45,212,191,.20),transparent 40%),radial-gradient(circle at 5% 60%,rgba(180,95,52,.16),transparent 38%),linear-gradient(160deg,#0A2423 0%,#0E3532 100%);padding:60px 0 56px}
+.p-hero h1{color:#fff}
+.p-hero .lead{color:rgba(255,255,255,.78)}
+.p-hero .tags{color:#F2B48C}
+.p-hero .btn{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}
+.p-hero .btn:hover{border-color:#fff;color:#fff;background:rgba(255,255,255,.06)}
+.p-hero .btn.primary{background:#2DD4BF;border-color:#2DD4BF;color:#0A2423}
+.p-hero .btn.primary:hover{background:#5EEAD4;border-color:#5EEAD4;color:#0A2423}
+.p-hero .p-meta{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.16)}
+.p-hero .p-meta div{border-color:rgba(255,255,255,.16)}
+.p-hero .p-meta dt{color:#F2B48C}
+.p-hero .p-meta dd{color:#fff}
+.p-hero .p-cover{border-color:rgba(255,255,255,.16);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.p-hero .p-cover figcaption{background:rgba(255,255,255,.04);color:rgba(255,255,255,.7);border-top-color:rgba(255,255,255,.12)}
+.p-hero :focus-visible{outline-color:#fff}
+@media (max-width:520px){.stats b{font-size:19px}.stats li+li{padding-left:10px}}
+/* option B2: light parts tinted toward the dark green so they feel related */
+:root{--bg:#F3F7F6;--border:#DCE6E3}
+section.band{background:#E8F0EE;border-color:#D5E2DE}
+section.band .card{background:#FFFFFF}
+footer{background:#0A2423;border-top-color:#0A2423;color:rgba(255,255,255,.6)}
+footer a{color:rgba(255,255,255,.8)}
+footer a:hover{color:#fff}
+
+/* primary buttons and active tab on dark areas: white instead of bright teal */
+.hero .btn.primary,.p-hero .btn.primary,.contact .btn.primary{background:#fff;border-color:#fff;color:#0A2423}
+.hero .btn.primary:hover,.p-hero .btn.primary:hover,.contact .btn.primary:hover{background:#E8F0EE;border-color:#E8F0EE;color:#0A2423}
+.topnav a.active{background:#fff;color:#0A2423}
+.contact .btn{gap:9px}
