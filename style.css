@@ -433,4 +433,8 @@ footer a:hover{color:#fff}
 .sb-theme .t-light{display:none}
 [data-theme="dark"] .sb-theme .t-light{display:inline}
 [data-theme="dark"] .sb-theme .t-dark{display:none}
-@media (min-width:1024px){.topbar .tb-actions{display:none}}
+@media (min-width:1024px){
+  .topbar .in > nav{margin-left:auto}
+  .topbar .tb-actions{margin-left:-6px;margin-right:-16px}
+  .topbar .theme-btn{width:34px;height:34px}
+}
