@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261229-9">
+<link rel="stylesheet" href="style.css?v=20270101-1">
 <script>/* light by default; dark only if the visitor chose it */
 try{if(localStorage.getItem('theme')==='dark'){document.documentElement.setAttribute('data-theme','dark')}}catch(e){}</script>
 </head>
@@ -330,6 +330,13 @@ function apply(t){var d=t==='dark';if(d){r.setAttribute('data-theme','dark')}els
 for(var i=0;i<bs.length;i++){bs[i].setAttribute('aria-pressed',d?'true':'false');bs[i].setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode')}}
 apply(r.getAttribute('data-theme')==='dark'?'dark':'light');
 for(var i=0;i<bs.length;i++){bs[i].addEventListener('click',function(){var t=r.getAttribute('data-theme')==='dark'?'light':'dark';apply(t);try{localStorage.setItem('theme',t)}catch(e){}})}})();
+</script>
+<button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>/* back to top: shows after scrolling down */
+(function(){var b=document.querySelector('.to-top');if(!b)return;
+function s(){b.classList.toggle('show',window.scrollY>600)}
+window.addEventListener('scroll',s,{passive:true});s();
+b.addEventListener('click',function(){var m=window.matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollTo({top:0,behavior:m?'auto':'smooth'})})})();
 </script>
 </body>
 </html>

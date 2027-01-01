@@ -438,3 +438,13 @@ footer a:hover{color:#fff}
   .topbar .tb-actions{margin-left:-6px;margin-right:-16px}
   .topbar .theme-btn{width:34px;height:34px}
 }
+
+/* back to top */
+.to-top{position:fixed;right:20px;bottom:20px;z-index:50;width:46px;height:46px;border-radius:50%;border:0;background:#B45F34;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(10,36,35,.28);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s,background .2s}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:#9A4E29}
+.to-top:focus-visible{outline:2px solid #fff;outline-offset:3px;box-shadow:0 0 0 5px #B45F34}
+[data-theme="dark"] .to-top{background:#E3A47E;color:#0A2423}
+[data-theme="dark"] .to-top:hover{background:#F2B48C}
+@media (max-width:720px){.to-top{right:16px;bottom:16px;width:44px;height:44px}}
+@media (prefers-reduced-motion:reduce){.to-top{transition:none}}
